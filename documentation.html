@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Documentation – World Happiness Visualization</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 850px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #333;
+    }
+    h1, h2 { color: #222; }
+    h2 { margin-top: 40px; border-bottom: 2px solid #eee; padding-bottom: 6px; }
+    img { max-width: 100%; border: 1px solid #ddd; margin: 15px 0; border-radius: 6px; }
+    .note { background: #f0f7ff; padding: 12px 16px; border-radius: 6px; margin: 20px 0; }
+    a { color: #1a73e8; }
+  </style>
+</head>
+<body>
+
+  <h1>N328 Final Project – Documentation</h1>
+  <p><strong>Student:</strong> Ashley Rogers<br>
+  <strong>Dataset:</strong> World Happiness Report 2023<br>
+  <strong>Live Visualization:</strong> <a href="index.html">View Interactive Visualization</a></p>
+
+  <h2>1. Design Process</h2>
+  <p>
+    I started by exploring the World Happiness Report 2023 dataset. 
+    The main question I wanted to answer was: 
+    <em>“How does a country’s economic wealth (GDP) relate to its overall happiness, and does this relationship change across different regions of the world?”</em>
+  </p>
+  <p>
+    I first sketched a few ideas on paper. My early ideas included a simple bar chart of the top 10 happiest countries and a basic scatter plot. 
+    After thinking about interaction, I decided a scatter plot of Happiness Score vs Logged GDP, with color by region and size by healthy life expectancy, would allow deeper exploration.
+  </p>
+
+  <h2>2. Rationale of Design Choices</h2>
+  <ul>
+    <li><strong>Scatter plot</strong> – Best way to show the relationship between two continuous variables (Happiness Score and GDP).</li>
+    <li><strong>Color by Region</strong> – Makes it easy to compare different parts of the world at a glance.</li>
+    <li><strong>Circle size = Healthy Life Expectancy</strong> – Adds a third variable without cluttering the chart.</li>
+    <li><strong>Bar chart of average happiness by region</strong> – Gives a quick summary and supports the scatter plot.</li>
+    <li><strong>Dropdown filter</strong> – Lets the user focus on one region at a time to explore patterns more clearly.</li>
+    <li><strong>Tooltips</strong> – Show detailed information for each country on hover without overcrowding the visualization.</li>
+  </ul>
+
+  <h2>3. Insights & Data Exploration</h2>
+  <p>Using the interactive visualization, I discovered several clear patterns:</p>
+  <ul>
+    <li>There is a strong positive relationship between Logged GDP and Happiness Score — richer countries tend to report higher happiness.</li>
+    <li>Western Europe and North America & ANZ generally score highest on both GDP and happiness.</li>
+    <li>Many countries in Sub-Saharan Africa and South Asia cluster at the lower end of both scales.</li>
+    <li>Some countries (especially in Latin America) have relatively high happiness scores even with moderate GDP, suggesting other factors (like social support) play an important role.</li>
+  </ul>
+
+  <h3>Screenshots</h3>
+  <img src="Screenshot1.png" alt="Full visualization">
+  <p><em>Full view of the visualization</em></p>
+
+  <img src="Screenshot2.png" alt="Western Europe filter">
+  <p><em>Filtered to Western Europe</em></p>
+
+  <h2>4. Video Demonstration</h2>
+  <p>
+    <a href="https://www.youtube.com/watch?v=i6iA8xncc9Y" target="_blank">Watch the video demonstration on YouTube</a>
+  </p>
+
+  <p style="margin-top: 50px;">
+    <a href="index.html">← Back to Interactive Visualization</a>
+  </p>
+
+</body>
+</html>
